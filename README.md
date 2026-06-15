@@ -1,5 +1,7 @@
 # MGtree: metagenomics analysis using a novel approach via short read alignments and a phylogenetic tree
 
+Sholes SL, Norton S, Gonzalez A, Gaspar JM. *Viruses* **2026**, 18(6), 643. [[link](https://www.mdpi.com/1999-4915/18/6/643)]
+
 ## Table of Contents
 * [Introduction](#intro)
 * [Reference sequences](#reference)
